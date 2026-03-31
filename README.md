@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Ananya Sharma 👋
 
-<!--
-**ananya-2810-tech/ananya-2810-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech AI & ML Student | VIT Bhopal  
+💻 Passionate about Artificial Intelligence, Machine Learning & Data Science  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+- 🌱 Currently learning Python and Machine Learning  
+- 📊 Interested in Data Science and AI projects  
+- 💡 Exploring new technologies and building skills  
+
+---
+
+## 🛠️ Skills
+- Python (Beginner)
+- Basics of Machine Learning
+- Problem Solving
+
+---
+
+## 🎯 Goal
+To become a skilled AI/ML engineer and work on real-world impactful projects.
